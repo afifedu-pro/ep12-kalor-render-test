@@ -1,0 +1,84 @@
+name: Render Ep12 Kalor 3D (test)
+
+# Tes kecepatan render via GitHub Actions: 3.757 frame dibagi 4 chunk
+# paralel (satu job per chunk), lalu disambung jadi satu MP4.
+# Jalan otomatis tiap push ke main, atau manual lewat workflow_dispatch.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  render-chunk:
+    name: Render chunk ${{ matrix.chunk }}
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        include:
+          - chunk: 0
+            frames: 0-939
+          - chunk: 1
+            frames: 940-1879
+          - chunk: 2
+            frames: 1880-2819
+          - chunk: 3
+            frames: 2820-3756
+      fail-fast: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npx remotion browser ensure
+      - name: Render chunk
+        run: >
+          npx remotion render AfifEduEpisode chunk-${{ matrix.chunk }}.mp4
+          --frames=${{ matrix.frames }}
+          --concurrency=1 --codec=h264 --crf=18
+          --pixel-format=yuv420p --gl=angle
+      - name: Check chunk
+        run: |
+          ls -lh chunk-${{ matrix.chunk }}.mp4
+          ffprobe -v error -show_entries format=duration,size -of default=noprint_wrappers=1 chunk-${{ matrix.chunk }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk }}
+          path: chunk-${{ matrix.chunk }}.mp4
+
+  stitch:
+    name: Stitch + publish
+    needs: render-chunk
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: chunks
+          merge-multiple: true
+      - name: Stitch chunks
+        run: |
+          ls -lh chunks/
+          printf "file 'chunk-0.mp4'\nfile 'chunk-1.mp4'\nfile 'chunk-2.mp4'\nfile 'chunk-3.mp4'\n" > chunks/list.txt
+          ffmpeg -y -f concat -safe 0 -i chunks/list.txt -c copy ep12-kalor-3d.mp4
+          ls -lh ep12-kalor-3d.mp4
+          ffprobe -v error -show_entries format=duration,size -of default=noprint_wrappers=1 ep12-kalor-3d.mp4
+          ffprobe -v error -show_entries stream=codec_type,codec_name,width,height,r_frame_rate -of default=noprint_wrappers=1 ep12-kalor-3d.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ep12-kalor-3d
+          path: ep12-kalor-3d.mp4
+      - name: Publish MP4 to output branch
+        run: |
+          git config user.name "afifedu-pro"
+          git config user.email "app.maggurupro@gmail.com"
+          git checkout --orphan output
+          git rm -rf . > /dev/null 2>&1 || true
+          mv ep12-kalor-3d.mp4 .
+          git add ep12-kalor-3d.mp4
+          git commit -m "Ep12 Kalor 3D — render GitHub Actions"
+          git push origin output --force
