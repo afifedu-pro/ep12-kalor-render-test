@@ -31,6 +31,8 @@ jobs:
           node-version: '24'
           cache: npm
       - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Install ffmpeg (ffprobe tidak ada di runner bawaan)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: npx remotion browser ensure
       - name: Render chunk
         run: >
@@ -55,6 +57,8 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - uses: actions/download-artifact@v4
         with:
           pattern: chunk-*
