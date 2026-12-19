@@ -1,0 +1,243 @@
+{
+  "$schema_note": "Ep12 Kalor — storyboard per klausa, VO Muse TTS (ffprobe), word timings ESTIMASI.",
+  "meta": {
+    "episodeId": "ep12-kalor",
+    "compositionId": "AfifEduEpisode",
+    "title": "Kenapa Sendok Logam Terasa Lebih Panas?",
+    "series": "Afif Edu",
+    "topic": "Kalor · Perpindahan Kalor & Q = m c ΔT",
+    "targetAudience": "Penonton umum dan pelajar SMP",
+    "platform": "YouTube Shorts, Instagram Reels, dan TikTok",
+    "aspectRatio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "transitionFrames": 14,
+    "durationInFrames": 3757,
+    "estimatedDurationSec": 125.23,
+    "safeZonePx": {
+      "top": 180,
+      "left": 72,
+      "right": 140,
+      "bottom": 340
+    },
+    "visualStyle": "Continuous 3D Cutaway & Clause-Synced Storytelling (Dual-World: Meja Lab Nyata ↔ Studio Blueprint Navy #08162B, Opaque-to-X-Ray morph, Micro-HUD 80–90% kanvas terbuka) dengan karakter tangan rigged faceless khas Afif Edu.",
+    "theme": {
+      "background": "#08162B",
+      "tableBackground": "#EDE7DC",
+      "surface": "#0F2747",
+      "primary": "#38BDF8",
+      "accent": "#F97316",
+      "highlight": "#FACC15",
+      "success": "#22C55E",
+      "textDark": "#0F172A",
+      "textLight": "#F8FAFC"
+    },
+    "learningObjectives": [
+      "Membedakan kalor dan suhu serta menyebutkan satuan kalor (joule dan kalori, 1 kal = 4,2 J).",
+      "Menjelaskan tiga cara perpindahan kalor (konduksi, konveksi, radiasi) dengan contoh sehari-hari.",
+      "Menghitung kalor dengan Q = m c ΔT dan Q = m L, termasuk contoh 0,5 kg air 25→75 °C (105.000 J) dan 1 kg es mencair (336.000 J)."
+    ]
+  },
+  "brand": {
+    "topicCardTitle": "Kalor & Cara Panas Berpindah",
+    "topicChips": [
+      "Kalor vs Suhu",
+      "3 Cara Pindah",
+      "Q = m c ΔT"
+    ]
+  },
+  "audio": {
+    "bgmFile": "audio/bgm-editorial.wav",
+    "bgmVolume": 0.12
+  },
+  "scenes": [
+    {
+      "id": "01-hook",
+      "role": "hook",
+      "title": "Sendok logam vs gagang kayu",
+      "durationSec": 13.83,
+      "audioFile": "audio/vo/1.mp3",
+      "narration": "Kenapa sendok logam terasa lebih panas dari gagang kayunya, padahal sama-sama dicelup di air panas? Ternyata, suhunya sama. Yang berpindah adalah kalor.",
+      "beats": [
+        {
+          "voCue": "Kenapa sendok logam terasa lebih panas dari gagang kayunya, padahal sama-sama dicelup di air panas?",
+          "visual": "Lihat visualDirection di storyboard (scene ini).",
+          "onScreen": "Sendok logam · Gagang kayu"
+        },
+        {
+          "voCue": "Ternyata, suhunya sama.",
+          "visual": "Lihat visualDirection di storyboard (scene ini).",
+          "onScreen": "Suhu sama"
+        },
+        {
+          "voCue": "Yang berpindah adalah kalor.",
+          "visual": "Lihat visualDirection di storyboard (scene ini).",
+          "onScreen": "Yang berpindah: kalor"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "01b-bumper",
+      "role": "brand-break",
+      "title": "Kalor & Cara Panas Berpindah",
+      "durationSec": 6.93,
+      "audioFile": "audio/vo/2.mp3",
+      "narration": "Yuk, belajar bareng Afif Edu tentang kalor dan cara panas berpindah!",
+      "beats": [
+        {
+          "voCue": "Yuk, belajar bareng Afif Edu tentang kalor dan cara panas berpindah!",
+          "visual": "Lihat visualDirection di storyboard (scene ini).",
+          "onScreen": "Kalor vs Suhu · 3 Cara Pindah · Q = m c ΔT"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "02-kalor-vs-suhu",
+      "role": "core-concept",
+      "title": "Kalor bukan suhu",
+      "durationSec": 18.6,
+      "audioFile": "audio/vo/3.mp3",
+      "narration": "Kalor adalah energi panas yang berpindah dari benda bersuhu tinggi ke benda bersuhu rendah. Suhu hanya menunjukkan seberapa panas atau dingin suatu benda. Satuan kalor adalah joule, dan satu kalori sama dengan empat koma dua joule.",
+      "beats": [
+        {
+          "voCue": "Kalor adalah energi panas yang berpindah dari benda bersuhu tinggi ke benda bersuhu rendah.",
+          "visual": "Lihat visualDirection di storyboard (scene ini).",
+          "onScreen": "Kalor = energi berpindah"
+        },
+        {
+          "voCue": "Suhu hanya menunjukkan seberapa panas atau dingin suatu benda.",
+          "visual": "Lihat visualDirection di storyboard (scene ini).",
+          "onScreen": "Panas → dingin"
+        },
+        {
+          "voCue": "Satuan kalor adalah joule, dan satu kalori sama dengan empat koma dua joule.",
+          "visual": "Lihat visualDirection di storyboard (scene ini).",
+          "onScreen": "1 kal = 4,2 J"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "03-perpindahan",
+      "role": "explanation",
+      "title": "Konduksi, konveksi, radiasi",
+      "durationSec": 20.23,
+      "audioFile": "audio/vo/4.mp3",
+      "narration": "Kalor berpindah dengan tiga cara. Konduksi, lewat sentuhan langsung, seperti panas merambat di sendok logam. Konveksi, lewat aliran zat, seperti air panas yang naik saat mendidih. Dan radiasi, tanpa zat perantara, seperti panas matahari sampai ke bumi.",
+      "beats": [
+        {
+          "voCue": "Kalor berpindah dengan tiga cara.",
+          "visual": "Lihat visualDirection di storyboard (scene ini).",
+          "onScreen": "Konduksi · sentuhan"
+        },
+        {
+          "voCue": "Konduksi, lewat sentuhan langsung, seperti panas merambat di sendok logam.",
+          "visual": "Lihat visualDirection di storyboard (scene ini).",
+          "onScreen": "Konveksi · aliran"
+        },
+        {
+          "voCue": "Konveksi, lewat aliran zat, seperti air panas yang naik saat mendidih.",
+          "visual": "Lihat visualDirection di storyboard (scene ini).",
+          "onScreen": "Radiasi · tanpa zat"
+        },
+        {
+          "voCue": "Dan radiasi, tanpa zat perantara, seperti panas matahari sampai ke bumi.",
+          "visual": "Lihat visualDirection di storyboard (scene ini).",
+          "onScreen": "Radiasi · tanpa zat"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "04-q-mc-delta-t",
+      "role": "worked-example",
+      "title": "Rumus Q = m c ΔT",
+      "durationSec": 27.8,
+      "audioFile": "audio/vo/5.mp3",
+      "narration": "Besar kalor yang diserap atau dilepas dihitung dengan rumus Q sama dengan m kali c kali delta T. Massa, kalor jenis, dan perubahan suhu menentukan besarnya. Contohnya, setengah kilogram air dipanaskan dari dua puluh lima ke tujuh puluh lima derajat Celsius. Dengan kalor jenis air empat ribu dua ratus joule per kilogram derajat Celsius, kalornya seratus lima ribu joule.",
+      "beats": [
+        {
+          "voCue": "Besar kalor yang diserap atau dilepas dihitung dengan rumus Q sama dengan m kali c kali delta T.",
+          "visual": "Lihat visualDirection di storyboard (scene ini).",
+          "onScreen": "Q = m × c × ΔT"
+        },
+        {
+          "voCue": "Massa, kalor jenis, dan perubahan suhu menentukan besarnya.",
+          "visual": "Lihat visualDirection di storyboard (scene ini).",
+          "onScreen": "0,5 kg · 25 → 75 °C"
+        },
+        {
+          "voCue": "Contohnya, setengah kilogram air dipanaskan dari dua puluh lima ke tujuh puluh lima derajat Celsius.",
+          "visual": "Lihat visualDirection di storyboard (scene ini).",
+          "onScreen": "c air = 4.200 J/kg°C"
+        },
+        {
+          "voCue": "Dengan kalor jenis air empat ribu dua ratus joule per kilogram derajat Celsius, kalornya seratus lima ribu joule.",
+          "visual": "Lihat visualDirection di storyboard (scene ini).",
+          "onScreen": "Q = 105.000 J"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "05-kalor-wujud",
+      "role": "explanation",
+      "title": "Kalor mengubah wujud",
+      "durationSec": 25.43,
+      "audioFile": "audio/vo/6.mp3",
+      "narration": "Kalor juga bisa mengubah wujud tanpa mengubah suhu. Es nol derajat mencair menjadi air nol derajat, dan air seratus derajat mendidih menjadi uap seratus derajat. Kalor yang dipakai untuk mengubah wujud dihitung dengan Q sama dengan m kali L. Satu kilogram es nol derajat butuh tiga ratus tiga puluh enam ribu joule untuk mencair seluruhnya.",
+      "beats": [
+        {
+          "voCue": "Kalor juga bisa mengubah wujud tanpa mengubah suhu.",
+          "visual": "Lihat visualDirection di storyboard (scene ini).",
+          "onScreen": "Es 0 °C → air 0 °C"
+        },
+        {
+          "voCue": "Es nol derajat mencair menjadi air nol derajat, dan air seratus derajat mendidih menjadi uap seratus derajat.",
+          "visual": "Lihat visualDirection di storyboard (scene ini).",
+          "onScreen": "Air 100 °C → uap 100 °C"
+        },
+        {
+          "voCue": "Kalor yang dipakai untuk mengubah wujud dihitung dengan Q sama dengan m kali L.",
+          "visual": "Lihat visualDirection di storyboard (scene ini).",
+          "onScreen": "Q = m × L"
+        },
+        {
+          "voCue": "Satu kilogram es nol derajat butuh tiga ratus tiga puluh enam ribu joule untuk mencair seluruhnya.",
+          "visual": "Lihat visualDirection di storyboard (scene ini).",
+          "onScreen": "1 kg es = 336.000 J"
+        }
+      ],
+      "sfx": []
+    },
+    {
+      "id": "06-kuis",
+      "role": "summary-cta",
+      "title": "Mana butuh kalor lebih besar?",
+      "durationSec": 15.2,
+      "audioFile": "audio/vo/7.mp3",
+      "narration": "Sekarang giliran kamu. Mana yang butuh kalor lebih besar: satu kilogram air yang naik sepuluh derajat, atau dua kilogram air yang naik sepuluh derajat? Tulis jawaban dan alasannya di kolom komentar!",
+      "beats": [
+        {
+          "voCue": "Sekarang giliran kamu.",
+          "visual": "Lihat visualDirection di storyboard (scene ini).",
+          "onScreen": "Tebak cepat"
+        },
+        {
+          "voCue": "Mana yang butuh kalor lebih besar: satu kilogram air yang naik sepuluh derajat, atau dua kilogram air yang naik sepuluh derajat?",
+          "visual": "Lihat visualDirection di storyboard (scene ini).",
+          "onScreen": "1 kg vs 2 kg air"
+        },
+        {
+          "voCue": "Tulis jawaban dan alasannya di kolom komentar!",
+          "visual": "Lihat visualDirection di storyboard (scene ini).",
+          "onScreen": "Tulis di komentar"
+        }
+      ],
+      "sfx": []
+    }
+  ]
+}
